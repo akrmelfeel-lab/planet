@@ -1,0 +1,195 @@
+
+      /* Custom scrollbar */
+      .custom-scrollbar::-webkit-scrollbar {
+        height: 8px;
+      }
+      
+      .custom-scrollbar::-webkit-scrollbar-track {
+        background: rgba(30, 41, 59, 0.5);
+        border-radius: 4px;
+      }
+      
+      .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: rgba(100, 116, 139, 0.7);
+        border-radius: 4px;
+      }
+      
+      .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+        background: rgba(148, 163, 184, 0.8);
+      }
+      
+      /* Custom date input */
+      .custom-date-input {
+        background-color: rgb(15, 23, 42);
+        border: 1px solid rgb(51, 65, 85);
+        border-radius: 0.75rem;
+        color: rgb(226, 232, 240);
+        padding: 0.5rem 1rem;
+        font-size: 0.875rem;
+        width: 100%;
+      }
+      
+      .custom-date-input:focus {
+        outline: none;
+        border-color: rgb(59, 130, 246);
+      }
+      
+      .date-input-wrapper {
+        position: relative;
+        display: inline-block;
+      }
+      
+      .date-input-wrapper::after {
+        content: '\f073';
+        font-family: 'Font Awesome 6 Free';
+        font-weight: 900;
+        position: absolute;
+        right: 12px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: rgb(148, 163, 184);
+        pointer-events: none;
+      }
+      
+      /* Sidebar mobile behavior */
+      @media (max-width: 1024px) {
+        .sidebar-mobile {
+          transform: translateX(-100%);
+          z-index: 50;
+        }
+        
+        .sidebar-mobile-hidden {
+          transform: translateX(-100%);
+        }
+        
+        .sidebar-mobile:not(.sidebar-mobile-hidden) {
+          transform: translateX(0);
+          box-shadow: 10px 0 30px rgba(0, 0, 0, 0.5);
+        }
+      }
+      
+      /* Line clamp utility */
+      .line-clamp-2 {
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      }
+      
+      /* Planet colors */
+      .mercury-color {
+        background: linear-gradient(135deg, #888888, #555555);
+      }
+      
+      .venus-color {
+        background: linear-gradient(135deg, #FFC649, #E39E22);
+      }
+      
+      .earth-color {
+        background: linear-gradient(135deg, #6B93D6, #4A7BC8);
+      }
+      
+      .mars-color {
+        background: linear-gradient(135deg, #FF6B4A, #D74B2C);
+      }
+      
+      .jupiter-color {
+        background: linear-gradient(135deg, #FFAF60, #E69440);
+      }
+      
+      .saturn-color {
+        background: linear-gradient(135deg, #F4D3A1, #D9B87E);
+      }
+      
+      .uranus-color {
+        background: linear-gradient(135deg, #6BDFFF, #4AC5E3);
+      }
+      
+      .neptune-color {
+        background: linear-gradient(135deg, #5B6BFF, #3A4BD6);
+      }
+      
+      .mercury-icon {
+        color: #AAAAAA;
+      }
+      
+      .venus-icon {
+        color: #FFC649;
+      }
+      
+      .earth-icon {
+        color: #6B93D6;
+      }
+      
+      .mars-icon {
+        color: #FF6B4A;
+      }
+      
+      .jupiter-icon {
+        color: #FFAF60;
+      }
+      
+      .saturn-icon {
+        color: #F4D3A1;
+      }
+      
+      .uranus-icon {
+        color: #6BDFFF;
+      }
+      
+      .neptune-icon {
+        color: #5B6BFF;
+      }
+      
+      /* Animation for loading */
+      @keyframes pulse {
+        0%, 100% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 0.5;
+        }
+      }
+      
+      .animate-pulse {
+        animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+      }
+      
+      /* Hover effects */
+      .hover-lift {
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+      
+      .hover-lift:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      }
+      
+      /* Smooth transitions */
+      .transition-all {
+        transition: all 0.3s ease;
+      }
+      
+      /* Loading spinner animation */
+      .fa-spin {
+        animation: fa-spin 2s linear infinite;
+      }
+      
+      @keyframes fa-spin {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+      
+      /* Fade in animation */
+      @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      
+      .fade-in {
+        animation: fadeIn 0.5s ease-in;
+      }
